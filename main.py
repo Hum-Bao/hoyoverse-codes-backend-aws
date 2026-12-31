@@ -1,8 +1,9 @@
 import logging
 from pathlib import Path
 
-import gitpush
 from dotenv import load_dotenv
+
+import gitpush
 from genshin import Genshin
 from starrail import HSR
 from zzz import ZZZ

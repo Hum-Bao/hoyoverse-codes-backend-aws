@@ -137,6 +137,7 @@ class HoYoGame:
         # {'data': None, 'message': 'Redemption code expired.', 'retcode': -2001}
         # {'data': null, 'message': 'The redemption code is no longer valid.', 'retcode': -2002}
         # {'data': null, 'message': 'Invalid redemption code.', 'retcode': -2003}
+        # {'data': null, 'message': 'This redemption code has reached its max usage limit.', 'retcode': -2006,
         # {'data': None, 'message': 'Redemption code has already been used', 'retcode': -2017}
         # {'data': None, 'message': 'Redemption code has already been used', 'retcode': -2018}
         # {"data": null, 'message': 'This code cannot be redeemed on this platform', 'retcode': -2024}
