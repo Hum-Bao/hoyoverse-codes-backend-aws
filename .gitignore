@@ -1,3 +1,13 @@
 .env
 *.txt
 *.pyc
+.venv/
+dist/
+*.zip
+.terraform/
+*.tfstate*
+*.tfvars
+backend.hcl
+__pycache__/
+.pytest_cache/
+.ruff_cache/
